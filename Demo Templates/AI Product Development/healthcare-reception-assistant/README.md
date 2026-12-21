@@ -16,7 +16,7 @@ python -m http.server 8000
 
 Open [http://localhost:8000](http://localhost:8000). You can also open `index.html` directly in a browser; the local server is recommended for consistent browser storage.
 
-## What to try
+## Verification (manual walkthrough)
 
 - Ask to book an assessment and submit a synthetic region and preferred time period. The request appears in the local reception queue as pending.
 - Ask about hours, addresses, prices, or services. Since no real approved content is provided, the demo routes the question for human review.
